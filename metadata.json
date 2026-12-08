@@ -1,0 +1,6 @@
+{
+  "name": "ClipGenius AI",
+  "description": "AI Universal Video Clipper that analyzes authorized long-form videos to create short clips up to 20 seconds with auto captions, smart 9:16 framing, and HD export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
